@@ -22,6 +22,7 @@ informe/           Informe en LaTeX (.tex, .pdf), referencias.bib y figuras
 | Archivo | Contenido |
 |---|---|
 | `datos_entic2024.csv.gz` | Microdatos de ENTIC Hogares 2024 (fuente: DANE) |
+| `ANEXO_B.xlsx` | Diccionario de datos del DANE (lo pide el script 01) |
 | `base_personas.csv.gz` | Base de personas |
 | `base_internet.csv.gz` | Personas de 5+ años que usan internet |
 | `base_usuarios_ia.csv.gz` | Usuarias y usuarios de herramientas de IA (n = 14.885) |
@@ -51,4 +52,4 @@ R con los paquetes `readxl`, `dplyr`, `survey`, `FactoMineR`, `poLCA`, `ggplot2`
 
 ## Informe
 
-`informe/anteproyecto_resultados_obtenidos.tex` se compila con `pdflatex` + `biber`/`bibtex` junto con `referencias.bib`.
+`informe/anteproyecto_resultados_obtenidos.tex` se compila con `pdflatex` + `bibtex` junto con `referencias.bib` y la carpeta `figuras/` (requiere el paquete de idioma español de babel). Los microdatos son de acceso abierto del DANE y se incluyen aquí solo para reproducir el análisis.
