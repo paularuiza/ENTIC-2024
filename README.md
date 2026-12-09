@@ -1,8 +1,5 @@
 # Uso de herramientas de IA en Colombia — ENTIC Hogares 2024
 
-Proyecto de investigación del seminario del Departamento de Estadística, Universidad Nacional de Colombia.
-Autores: María Paula Ruiz y Andrés Torres (Grupo 05).
-
 Analiza qué personas usan herramientas de inteligencia artificial y para qué finalidades, con los microdatos de la
 Encuesta de Tecnologías de la Información y las Comunicaciones en Hogares (ENTIC Hogares) 2024 del DANE.
 Métodos: estimación con diseño muestral, análisis de correspondencias múltiples (ACM), análisis de clases latentes,
