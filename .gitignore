@@ -1,0 +1,11 @@
+resultados/
+datos_procesados/
+*.Rhistory
+.RData
+.Rproj.user/
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
